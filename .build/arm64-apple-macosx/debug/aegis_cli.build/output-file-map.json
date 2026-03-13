@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/master.swiftdeps"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.dia"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.dia"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.dia"
+  }
+}

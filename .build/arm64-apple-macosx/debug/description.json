@@ -1,0 +1,570 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Aegis-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources",
+      "importPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Aegis",
+      "moduleOutputPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule",
+      "objects" : [
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "Aegis_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "aegis"
+      ],
+      "outputFileMapPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift",
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift",
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift",
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift"
+      ],
+      "tempsPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.aegis-cli-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources",
+      "importPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "aegis_cli",
+      "moduleOutputPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule",
+      "objects" : [
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "aegis_cli_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "aegis"
+      ],
+      "outputFileMapPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift",
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift",
+        "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift"
+      ],
+      "tempsPath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Aegis" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "Aegis",
+      "-package-name",
+      "aegis",
+      "-c",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift",
+      "-I",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "Aegis_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "aegis",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "aegis_cli" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "aegis_cli",
+      "-package-name",
+      "aegis",
+      "-c",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift",
+      "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift",
+      "-I",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "aegis_cli_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "aegis",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Aegis" : [
+
+    ],
+    "aegis_cli" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources"
+    },
+    "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

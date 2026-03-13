@@ -1,0 +1,137 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "Aegis-arm64-apple-macosx26.0-debug.exe": ["<Aegis-arm64-apple-macosx26.0-debug.exe>"]
+  "Aegis-arm64-apple-macosx26.0-debug.module": ["<Aegis-arm64-apple-macosx26.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "aegis-cli-arm64-apple-macosx26.0-debug.exe": ["<aegis-cli-arm64-apple-macosx26.0-debug.exe>"]
+  "aegis-cli-arm64-apple-macosx26.0-debug.module": ["<aegis-cli-arm64-apple-macosx26.0-debug.module>"]
+  "main": ["<Aegis-arm64-apple-macosx26.0-debug.exe>","<Aegis-arm64-apple-macosx26.0-debug.module>","<aegis-cli-arm64-apple-macosx26.0-debug.exe>","<aegis-cli-arm64-apple-macosx26.0-debug.module>"]
+  "test": ["<Aegis-arm64-apple-macosx26.0-debug.exe>","<Aegis-arm64-apple-macosx26.0-debug.module>","<aegis-cli-arm64-apple-macosx26.0-debug.exe>","<aegis-cli-arm64-apple-macosx26.0-debug.module>"]
+default: "main"
+nodes:
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis":
+    is-mutated: true
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli":
+    is-mutated: true
+commands:
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources"]
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources"
+
+  "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<Aegis-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<Aegis-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<Aegis-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<Aegis-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule"]
+    outputs: ["<Aegis-arm64-apple-macosx26.0-debug.module>"]
+
+  "<aegis-cli-arm64-apple-macosx26.0-debug.exe>":
+    tool: phony
+    inputs: ["<aegis-cli-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    outputs: ["<aegis-cli-arm64-apple-macosx26.0-debug.exe>"]
+
+  "<aegis-cli-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule"]
+    outputs: ["<aegis-cli-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.Aegis-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/Aegis"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug","-o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis","-module-name","Aegis","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_Aegis_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.Aegis-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist"]
+    outputs: ["<Aegis-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/Aegis"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis-entitlement.plist","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis"]
+
+  "C.Aegis-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule"]
+    description: "Compiling Swift Module 'Aegis' (4 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","Aegis","-emit-dependencies","-emit-module","-emit-module-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/Aegis.swiftmodule","-output-file-map","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/output-file-map.json","-incremental","-c","@/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/sources","-I","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","Aegis_main","-color-diagnostics","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","aegis"]
+
+  "C.aegis-cli-arm64-apple-macosx26.0-debug.exe":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/aegis-cli"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug","-o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli","-module-name","aegis_cli","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_aegis_cli_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx14.0","-Xlinker","-add_ast_path","-Xlinker","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.aegis-cli-arm64-apple-macosx26.0-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist"]
+    outputs: ["<aegis-cli-arm64-apple-macosx26.0-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/aegis-cli"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli-entitlement.plist","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis-cli"]
+
+  "C.aegis-cli-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Models.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/Storage.swift","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/main.swift","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources"]
+    outputs: ["/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Models.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/Storage.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/main.swift.o","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule"]
+    description: "Compiling Swift Module 'aegis_cli' (3 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","aegis_cli","-emit-dependencies","-emit-module","-emit-module-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules/aegis_cli.swiftmodule","-output-file-map","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/output-file-map.json","-incremental","-c","@/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/aegis_cli.build/sources","-I","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx14.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","aegis_cli_main","-color-diagnostics","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","aegis"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/","/Users/krusty/Developer/GitHub/Aegis/Sources/aegis-cli/","/Users/krusty/Developer/GitHub/Aegis/Package.swift","/Users/krusty/Developer/GitHub/Aegis/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

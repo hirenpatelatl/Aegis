@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/master.swiftdeps"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/AegisApp.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/AegisApp.dia"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/ContentView.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/ContentView.dia"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Models.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Models.dia"
+  },
+  "/Users/krusty/Developer/GitHub/Aegis/Sources/Aegis/Storage.swift": {
+    "dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.d",
+    "object": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swift.o",
+    "swiftmodule": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage~partial.swiftmodule",
+    "swift-dependencies": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.swiftdeps",
+    "diagnostics": "/Users/krusty/Developer/GitHub/Aegis/.build/arm64-apple-macosx/debug/Aegis.build/Storage.dia"
+  }
+}
